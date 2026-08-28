@@ -1,12 +1,16 @@
+@import url('https://googleapis.com');
 @import "tailwindcss";
 
-@import url('https://fonts.googleapis.com/css2?family-Manrope:wght@200..800&display=swap');
-
-* {
-  font-family: "Manrope", sans-serif;
-  font-weight: 500;
+@theme {
+  --font-sekuya: "Sekuya", system-ui;
+  --font-red-hat-mono: "Red+Hat+Mono", monospace;
+  --color-brand-green: #77B581;
+  --color-brand-beige: #EFEFD7;
 }
 
-@theme {
-  --color-primary: #5044E5;
+.border {
+  border:26px solid var(--color-brand-green);
+  outline:24px solid var(--color-brand-beige);
+  outline-offset: -24px;
+  min-height:100vh;
 }
